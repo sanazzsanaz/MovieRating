@@ -9,3 +9,6 @@ __pycache__/
 .vscode/
 .dist/
 build/
+*.db
+movie_rating.db
+sqlite3.db
