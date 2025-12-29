@@ -1,0 +1,19 @@
+from typing import Generic, TypeVar
+from pydantic import BaseModel
+
+T = TypeVar("T")
+
+
+class SuccessResponse(BaseModel, Generic[T]):
+    status: str = "success"
+    data: T
+
+
+class ErrorBody(BaseModel):
+    code: int
+    message: str
+
+
+class FailureResponse(BaseModel):
+    status: str = "failure"
+    error: ErrorBody

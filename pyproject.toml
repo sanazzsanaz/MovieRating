@@ -1,5 +1,6 @@
 [project]
-name = "movie rating"
+name = "movie_rating_system"
+
 version = "0.1.0"
 description = "movie project"
 authors = [
